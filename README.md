@@ -65,7 +65,7 @@ The **Platform Operations Control Center** market (spanning multi-account cloud 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Category | Description | License | Language |
+| GitHub_Stars | Project | Category | Description | License | Language |
 |-------|---------|----------|-------------|---------|----------|
 | [![Netdata Stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers) | **[Netdata](https://github.com/netdata/netdata)** | Real-Time Infrastructure Monitoring | Per-second metrics collection, auto-discovery, zero-config dashboards, anomaly detection, and streaming to cloud/TSDBs. 1M+ metrics/sec per node. | GPL-3.0 | C, Python |
 | [![Grafana Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | **[Grafana](https://github.com/grafana/grafana)** | Dashboarding & Visualization | De facto open-source dashboarding (AGPL-3.0). Connects to Prometheus, Loki, Elasticsearch, Postgres, 100+ sources. Rich panels, templating, alerting, massive community library. | AGPL-3.0 | Go, TypeScript |
@@ -82,8 +82,8 @@ The **Platform Operations Control Center** market (spanning multi-account cloud 
 | [![Robusta Stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers) | **[Robusta](https://github.com/robusta-dev/robusta)** | Kubernetes Troubleshooting & Automation | K8s-native observability: auto-investigates alerts, enriches with context, runs playbooks, sends to Slack/Teams/PagerDuty. 200+ built-in playbooks. | Apache-2.0 | Python, Go |
 | [![Exordos Core Stars](https://img.shields.io/github/stars/exordos/exordos_core?style=social&color=white)](https://github.com/exordos/exordos_core/stargazers) | **[Exordos Core](https://github.com/exordos/exordos_core)** | NoOps Declarative Platform | Declarative infrastructure management (bare metal → apps), image-based provisioning, AI-ready with MCP server, sovereign on-prem deployment, element ecosystem marketplace. | Apache-2.0 | Python, Go |
 
-> 💡 **Sorting**: Table is sorted by **GitHub Stars (descending)** — most popular first.  
-> 🏷️ **Badges**: Each star badge links directly to the project's stargazers page (`style=social`, `color=white`).
+> 💡 **Sorting**: Table is sorted by **GitHub_Stars (descending)** — most popular first.  
+> 🏷️ **Badges**: Each Stars_Badge links directly to the project's stargazers page (`style=social`, `color=white`).
 
 ### Additional Strong Open-Source Options
 
